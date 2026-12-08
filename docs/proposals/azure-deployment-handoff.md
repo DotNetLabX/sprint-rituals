@@ -85,7 +85,7 @@ migrating old Reflekt data.
 
 - **New App Service instead of replacing `<old-fokus-app>`** — zero risk to the live app and a clean
   side-by-side test, but a new URL and a second Google redirect URI. Owner chose replacement.
-- **Knowledge-gateway pattern** (GitHub Actions → GHCR images → Azure Container Apps, numbered
+- **Another project's pattern** (GitHub Actions → GHCR images → Azure Container Apps, numbered
   idempotent provisioning scripts) — production-grade, but SQLite files need mounted storage in
   containers, and the provisioning surface (Front Door, Key Vault, Postgres) is far beyond what one
   internal app needs today. A sensible later step if the suite moves to Postgres.

@@ -92,9 +92,9 @@ nexus-dotnet 1.2.0)** before routing — they are not stale-against-a-since-fixe
 ## Maintainer disposition — applied in the nexus source repo, 2026-06-29 (→ nexus 1.18.7)
 
 Consolidated by the **learner** on the maintainer's machine (the plugin source repo, ADR-1), alongside
-the knowledge-gateway file of the same date.
+another project's file of the same date.
 
 | Item | Disposition | Where (nexus 1.18.7) |
 |------|-------------|----------------------|
-| Custom spawn-name suffix defeats `agent_type`/owner matching in two hooks | **[APPLIED]** — exactly as proposed: a single shared helper `hooks/scripts/lib/resolve-role.js` resolves the base role for **both** `verify-gate.js` and `boundary-detector.js`, full-token-first then longest-prefix peel (the `team-lead`→`team` landmine you flagged is handled and tested). Merged with knowledge-gateway P1 — combined ~27 occurrences. | `lib/resolve-role.js` + both hooks + `tests/unit/resolve-role.test.mjs` |
+| Custom spawn-name suffix defeats `agent_type`/owner matching in two hooks | **[APPLIED]** — exactly as proposed: a single shared helper `hooks/scripts/lib/resolve-role.js` resolves the base role for **both** `verify-gate.js` and `boundary-detector.js`, full-token-first then longest-prefix peel (the `team-lead`→`team` landmine you flagged is handled and tested). Merged with another project's matching item — combined ~27 occurrences. | `lib/resolve-role.js` + both hooks + `tests/unit/resolve-role.test.mjs` |
 | Skill gap: `group-scalars-into-value-object` (nexus-dotnet) | **[DEFERRED — separate pass]** — confirmed a genuine 2× gap (not stale); authoring a full nexus-dotnet skill (scaffold + lint gate via `improve-skills`) is its own piece of work, scheduled as the next learner pass rather than folded into this hook/prose batch. Still tracked. | (pending) |

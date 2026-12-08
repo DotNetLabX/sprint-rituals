@@ -135,8 +135,8 @@ Gap flags the estate noticed in a plan's Gap?/justification cell but never logge
 - 2026-07-18 — Initial registry from full-estate sweep (77 plans / 74 lessons). 33 open
   candidates (30 gaps, 3 fixes), 13 covered/built rows, 1 killed cluster, 4 capture leaks.
   Skeptic: fresh-context subagent; verdicts in session scratchpad `skeptic-verdicts.md`.
-- 2026-07-18 — Owner triage per cross-repo cross-check (knowledge-gateway
-  `docs/skill-gaps/cross-repo.md` §B/§C): `build-verification-sweep` + `documentation-kb-update`
+- 2026-07-18 — Owner triage per cross-repo cross-check (another
+  project's cross-repo skill-gap list, §B/§C): `build-verification-sweep` + `documentation-kb-update`
   → rejected (governed-by-convention); `apply-mapster-mapping` + `shared-cross-slice-wire-record`
   → confirmed (build queued); `group-scalars-into-value-object` → confirmed (upstream hold).
   Fokus/reflekt-evidenced rows left `candidate` pending the §D.2 subsumption decision.
